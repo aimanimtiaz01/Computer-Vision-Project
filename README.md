@@ -287,7 +287,7 @@ Uploaded on Google Drive (Link submitted in the Assignment Document)
 
 ## 10. Student Contribution
 
-**Student:** Aiman Imtiaz Ranjha
-**Contribution:** Development of the AMIS Attendance Management Module
-**Course:** Computer Vision – BSAI (7)
-**Final Year Project:** AMIS – Academic Intelligent Management System
+- **Student:** Aiman Imtiaz Ranjha
+- **Contribution:** Development of the AMIS Attendance Management Module
+- **Course:** Computer Vision – BSAI (7)
+- **Final Year Project:** AMIS – Academic Intelligent Management System
